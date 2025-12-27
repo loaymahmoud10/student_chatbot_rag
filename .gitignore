@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables (Safety measure)
+.env
+
+# MacOS system files
+.DS_Store
+
+# Vector Stores (optional, usually you don't push these)
+faiss_index/
+chroma_db/
