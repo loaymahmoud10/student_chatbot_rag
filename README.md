@@ -20,7 +20,7 @@ Supports per-session memory, history, and Groq LLMs.
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/your-repo/student_chatbot_rag.git
+git clone https://github.com/loaymahmoud10/student_chatbot_rag
 cd student_chatbot_rag
 
 2. Create & activate virtual environment
